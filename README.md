@@ -35,10 +35,6 @@
 ### ● Move the Y-axis slider, or enter a value, and observe the movement of the Y-axis assembly.
 ### ● Move the Z-axis slider, or enter a value, and observe the movement of the Z-axis assembly.
 
-### 7. Take screenshots of each assembly and of the axis movements, and add them to the README.
-
-![image](paste-your-screenshot-link-here)
-
 ### ●	All the processes related to pre-processing will be shown on the screen.
 ### ●	Select CAD file preparation from the visible list.
 ### ●	When the first process is selected then it will open in the blank space in the left side of the screen.
