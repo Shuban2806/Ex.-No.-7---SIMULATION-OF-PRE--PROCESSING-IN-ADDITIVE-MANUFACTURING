@@ -1,36 +1,43 @@
-# Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
+# Ex. No.6.1  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
 ### DATE: 
+18/12/2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
 ## REQUIREMENTS:
+### Virtual Labs software
 ### System - Windows 7 or higher, 1 GB RAM.
 
 ## PROCEDURE:
-### Pre-processing encompasses the steps between design and printing. Process of 3D printing starts with designing in CAD. Then printer software slices 3D CAD file into layers. For each slice, the software converts the data into machine code that determines tool paths for the machine to follow. The various steps in pre-processing from design to printing are as follows:
+### The simulation is used to assemble the X, Y and Z axes of a Cartesian 3D printer part by part, and then to observe the movement of each axis.
 
-### 1)	CAD File
-### 2)	Conversion to STL a. Orientation b. Support Structure c. Slicing d. Path Planning
+### 1. Open the Virtual Labs "Simulation of Cartesian 3D Printer Machine" link and go to the Simulation tab.
 
-### 1. CAD File
-### Every manufacturing process starts with the process of designing and as in any type of manufacturing, there are certain limitations to the materials and manufacturing processes that dictate how the product should be designed, 3D printing is no different. In 3d printing, characteristics of hardware, software, temperature, filament and many other factors play an important role in how a digital model translates into a printed object. Some of them are designed with a strong base, grain direction, overhung, wall thickness, round corners and tolerances.
+### 2. X-Axis Assembly
+### ● Select X-Axis Assembly from the visible list.
+### ● All the parts related to the X-axis are shown on the screen.
+### ● Select the parts in the sequence in which they are shown.
+### ● The first part opens in the blank space on the left side of the screen.
+### ● When the correct part is selected, it gets assembled with the previously selected parts.
+### ● If the sequence is incorrect, a pop-up appears showing the name of the part to be selected.
 
-### 2. Conversion to STL
-### In order to check the interface of the object and make it reliable to 3d printers, conversion to STL file is required. It also facilitates other features like quick error check, bridging the gap between CAD platforms, exhibition purposes and 3D digitizer extension.
+### 3. Y-Axis Assembly
+### ● Select Y-Axis Assembly and assemble its parts in the same way.
 
-### a. Orientation:
-### Orientation plays a vital role in the final product of 3d printing as it affects the part accuracy, manufacturing time, strength and surface finish. There are various orientations by which we can print the object such as vertically upward, vertically downward and in horizontal plane.
+### 4. Z-Axis Assembly
+### ● Select Z-Axis Assembly and assemble its parts in the same way.
 
-### b. Support Structure:
-### Support structures are required where the objects are unable to get printed directly. Support structures help to guarantee the printability of a section during the 3D printing measure and also it can assist with forestalling part twisting, secure a section to the printing bed and guarantee that parts are joined to the fundamental body of the printed part.
+### 5. Complete-Axis Assembly
+### ● Select Complete-Axis Assembly and assemble all the parts in the sequence shown to build the full Cartesian 3D printer.
 
-### c. Slicing:
-### The motive behind slicing a 3D model is to transform the model into guidelines for the 3D printer. To play out this errand, the slicing software isolates the item into numerous layers. It's classified "slicing" since it "slices" the 3D model to make numerous layers. After the layers have been made, the slicing software applies different qualities to every one of them.
+### 6. Playing with Axes
+### ● Move the X-axis slider, or enter a value within the given range and press Enter, and observe the movement of the X-axis assembly.
+### ● Move the Y-axis slider, or enter a value, and observe the movement of the Y-axis assembly.
+### ● Move the Z-axis slider, or enter a value, and observe the movement of the Z-axis assembly.
 
-### d. Path Planning:
-### Path planning helps to improve the printed surface quality, shape accuracy and infill distribution quality. There are various ways for path planning which can be used to print the objects which may affect the following factors in objects like raster path, grid path, spiral path and zigzag path.
+### 7. Take screenshots of each assembly and of the axis movements, and add them to the README.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/baef8515-67d7-4c96-accc-4ee88035c9e7)
+![image](paste-your-screenshot-link-here)
 
 ### ●	All the processes related to pre-processing will be shown on the screen.
 ### ●	Select CAD file preparation from the visible list.
@@ -39,14 +46,16 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 ## OUTPUT:
-![123_1](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ec8dafd7-cb7c-4a5b-936c-41e86a32a9da)
-![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
-![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
+<img width="1667" height="900" alt="image" src="https://github.com/user-attachments/assets/4ce40af1-6c77-4beb-8ef0-f23cb297d839" />
+<img width="1582" height="902" alt="image" src="https://github.com/user-attachments/assets/0e5005c2-3678-419e-a298-e5f0fba29f4b" />
+<img width="1706" height="896" alt="image" src="https://github.com/user-attachments/assets/f7091749-c5e4-4ebc-a8e1-4053cbecfb6b" />
+<img width="1915" height="607" alt="image" src="https://github.com/user-attachments/assets/b68f38bf-14ba-4c5f-87af-5b1bc676f84a" />
+
 
 ## Output:
 
-### Name:
-### Register Number:
+### Name: Shuban S
+### Register Number: 212226040511
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
