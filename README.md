@@ -41,6 +41,9 @@
 ### ●	Select the options of process of pre-processing in the sequence in which they are shown.
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
+<img width="581" height="785" alt="image" src="https://github.com/user-attachments/assets/e7c57d63-cdcb-4841-80a0-1db7ccc4abb6" />
+
+
 ## OUTPUT:
 <img width="1667" height="900" alt="image" src="https://github.com/user-attachments/assets/4ce40af1-6c77-4beb-8ef0-f23cb297d839" />
 <img width="1582" height="902" alt="image" src="https://github.com/user-attachments/assets/0e5005c2-3678-419e-a298-e5f0fba29f4b" />
